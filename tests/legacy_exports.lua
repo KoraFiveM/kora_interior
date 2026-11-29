@@ -5,7 +5,7 @@ function GetInvokingResource() return 'legacy-consumer' end
 dofile('../kora_lib/build/initiate.lua')
 dofile('../kora_lib/modules/util/shared.lua')
 dofile('../kora_lib/local/resources/client.lua')
-Kora.compat = dofile('../kora_lib/compat/provider.lua')()
+Kora.compat = (function() local saved = Kora; dofile('../kora_lib/build/initiate.lua'); dofile('../kora_lib/modules/bridge/compat/shared/provide_export.lua'); local compat = Kora.compat; Kora = saved; return compat end)()
 local provided, entities, released, fades, created = {}, {}, 0, {}, {}
 exports = setmetatable({}, { __call = function(_, name, fn) provided[name] = fn end,
     __index = function() return setmetatable({}, { __index = function(_, name)
