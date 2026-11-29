@@ -1,4 +1,5 @@
 fx_version 'cerulean'
+name 'kora_interior'
 game 'gta5'
 
 provide 'qb-interior'

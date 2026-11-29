@@ -30,6 +30,16 @@ The bundled standard motel is available as `CreateFurniMotelStandard`; the
 optional `CreateFurniMotel` remains a separate model. `CreateGarageMed` uses the
 actual bundled `shell_garagem` archetype. See [asset evidence and placement limits](docs/shell-geometry.md).
 
+## Install
+
+1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), or copy this folder into your `resources` directory.
+2. Make sure its dependency starts first: `kora_lib`.
+3. Add `ensure kora_interior` to your `server.cfg`, before any resource that creates shells.
+
+## Configuration
+
+`shared/config.lua` has one option: `Config.DefaultGeometryPlacement` (`'legacy'` by default, or `'centered'`), used by `createGeometry` when the caller passes no placement.
+
 ![image](https://user-images.githubusercontent.com/57848836/158275226-e80563dc-5b71-4883-a485-997878b8d440.png)
 
 # License
