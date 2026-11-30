@@ -7,13 +7,11 @@
 > **Help shape Kora:** try it out, share feedback, report bugs through this
 > repository’s Issues, and contribute improvements through pull requests.
 
-# Kora-interior
+# kora_interior
 
-**Shells provided by K4MB1 Originally for QBCore**
+A collection of interior shell models for the Kora framework, with exports for creating and removing them.
 
-https://www.k4mb1maps.com/
-
-https://discord.gg/JrjkacM
+## Exports
 
 `exports.kora_interior:createGeometry(origin, exitOffset, model, placement)` returns
 `{ objects, { exit = exitOffset } }` or `false, reason`. It creates frozen,
@@ -30,9 +28,13 @@ The bundled standard motel is available as `CreateFurniMotelStandard`; the
 optional `CreateFurniMotel` remains a separate model. `CreateGarageMed` uses the
 actual bundled `shell_garagem` archetype. See [asset evidence and placement limits](docs/shell-geometry.md).
 
-## Install
+## Requirements
 
-1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), or copy this folder into your `resources` directory.
+`kora_lib`.
+
+## Installation
+
+1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), (the normal path), or copy this folder into your `resources` directory.
 2. Make sure its dependency starts first: `kora_lib`.
 3. Add `ensure kora_interior` to your `server.cfg`, before any resource that creates shells.
 
@@ -40,9 +42,19 @@ actual bundled `shell_garagem` archetype. See [asset evidence and placement limi
 
 `shared/config.lua` has one option: `Config.DefaultGeometryPlacement` (`'legacy'` by default, or `'centered'`), used by `createGeometry` when the caller passes no placement.
 
-![image](https://user-images.githubusercontent.com/57848836/158275226-e80563dc-5b71-4883-a485-997878b8d440.png)
+Full documentation: [docs/](docs/index.md).
 
-# License
+## Compatibility
+
+Existing shell factories and `DespawnInterior` are also exported under `qb-interior`, using the same handlers and legacy object/POI return shapes. Native geometry ownership helpers remain under `kora_interior`. Optional shell models still require their corresponding installed assets; registering a factory does not install a paid or external shell pack.
+
+## Credits
+
+The shell models are by K4MB1 ([k4mb1maps.com](https://www.k4mb1maps.com/), originally released for QBCore). Derived from the QBCore interior resources.
+
+## Licence
+
+GPL-3.0, see [LICENSE](LICENSE). Upstream notice:
 
     QBCore Framework
     Copyright (C) 2021 Joshua Eger
@@ -60,6 +72,3 @@ actual bundled `shell_garagem` archetype. See [asset evidence and placement limi
     You should have received a copy of the GNU General Public License
     along with this program.  If not, see <https://www.gnu.org/licenses/>
 
-Existing shell factories and `DespawnInterior` are also exported under `qb-interior`, using the same handlers and legacy object/POI return shapes. Native geometry ownership helpers remain under `kora_interior`. Optional shell models still require their corresponding installed assets; registering a factory does not install a paid or external shell pack.
-
-Full documentation: see [docs/](docs/index.md).
