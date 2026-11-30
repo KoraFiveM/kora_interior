@@ -1,4 +1,4 @@
-package.path = '../kora_lib/test/?.lua;' .. package.path
+package.path = dofile('tests/kora_test_path.lua')('kora_lib') .. '?.lua;' .. package.path
 local net = require('mocks').install()
 Config = { DefaultGeometryPlacement = 'legacy' }
 local invoker = 'kora_housing'
