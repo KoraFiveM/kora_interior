@@ -1,11 +1,12 @@
 fx_version 'cerulean'
+name 'kora_interior'
 game 'gta5'
 
 provide 'qb-interior'
 lua54 'yes'
 author 'Kora + K4mb1 original work with QBCore'
 description 'Collection of shell models with exports for creating them'
-version '0.2.2'
+version '1.0.0'
 this_is_a_map 'yes'
 
 dependency 'kora_lib'
