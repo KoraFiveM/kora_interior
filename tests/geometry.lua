@@ -23,7 +23,7 @@ Kora.stream = { loadModel = function(_, callback)
     released = released + 1
     return 123
 end }
-Kora.compat = dofile('../kora_lib/compat/provider.lua')()
+Kora.compat = (function() local saved = Kora; dofile('../kora_lib/build/initiate.lua'); dofile('../kora_lib/modules/bridge/compat/shared/provide_export.lua'); local compat = Kora.compat; Kora = saved; return compat end)()
 dofile('client/main.lua')
 local checks = 0
 local function check(value, message) assert(value, message); checks = checks + 1 end
