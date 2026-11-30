@@ -17,6 +17,7 @@
     ],
     "test": [
       "tests/geometry.lua",
+      "tests/kora_test_path.lua",
       "tests/legacy_exports.lua"
     ]
   },
