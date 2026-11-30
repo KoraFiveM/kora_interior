@@ -75,6 +75,7 @@ end)
 
 legacyExport('DespawnInterior', function(objects, cb)
     for _, obj in pairs(objects or {}) do
+        ownedGeometry[obj] = nil
         if DoesEntityExist(obj) then
             DeleteEntity(obj)
         end
@@ -90,6 +91,7 @@ local function createShell(spawn, exit, model)
     SetModelAsNoLongerNeeded(modelHash)
     if not house or house == 0 or not DoesEntityExist(house) then return false, Kora.lang('Error.geometry_creation_failed') end
     FreezeEntityPosition(house, true)
+    ownedGeometry[house] = true
     Kora.visuals.fade(vector4(spawn.x + exit.x, spawn.y + exit.y, spawn.z + exit.z, exit.w or exit.h or 0))
     return { { house }, { exit = exit } }
 end
