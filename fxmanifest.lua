@@ -28,4 +28,8 @@ files {
 
 data_file 'DLC_ITYP_REQUEST' 'stream/starter_shells_k4mb1.ytyp'
 
-server_script 'server/kora_versioncheck.lua'
+-- The version check calls Kora.versioncheck on the server, so the server realm needs kora_lib's proxy too.
+server_scripts {
+    '@kora_lib/init.lua',
+    'server/kora_versioncheck.lua',
+}
