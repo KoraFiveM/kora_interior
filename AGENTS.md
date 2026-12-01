@@ -1,6 +1,6 @@
 # kora_interior agent guide
 
-`kora_interior` is a client-only Kora FiveM resource that provides interior shell models and exports to spawn them: legacy shell factories (also exported as `qb-interior`) in `client/main.lua` (16 bundled models) and `client/optional.lua` (109 factories for optional packs), plus `createGeometry`/`removeGeometry` for teleport-free local geometry. Layout: `fxmanifest.lua`, `config.lua`, `client/`, `stream/` (bundled models and `.ytyp`), `.workspace/test/` (offline Lua/Python checks), `.workspace/qa/` (kora_qa feature file), `.workspace/docs/`, `.workspace/notes/`.
+`kora_interior` is a client-only Kora FiveM resource that provides interior shell models and exports to spawn them: legacy shell factories (also exported as `qb-interior`) in `client/main.lua` (16 bundled models) and `client/optional.lua` (109 factories for optional packs), plus `createGeometry`/`removeGeometry` for teleport-free local geometry. Layout: `fxmanifest.lua`, `config.lua`, `client/`, `stream/` (bundled models and `.ytyp`), `.workspace/test/` (offline Lua/Python checks), `.workspace/docs/`, `.workspace/notes/`.
 
 ## Documentation
 

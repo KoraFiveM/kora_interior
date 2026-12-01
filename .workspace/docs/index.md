@@ -30,7 +30,7 @@ Current version: see `version` in `fxmanifest.lua`.
 - [Shell catalog](./shell-catalog.md) - every factory with model name and exit offset
 - [Events](./events.md) - the one client event this resource listens to and the one it triggers
 - [Bundled shell geometry evidence](./shell-geometry.md) - bundled asset bounds and placement limits
-- [Testing](./testing.md) - offline tests and QA scenarios
+- [Testing](./testing.md) - offline tests
 - [Troubleshooting](./troubleshooting.md) - known caveats and common problems
 
 This resource registers no commands (so there is no commands page), no server events, no items, no ACE permissions and uses no database tables.
