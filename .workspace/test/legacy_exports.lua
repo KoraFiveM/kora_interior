@@ -1,4 +1,4 @@
-package.path = dofile('tests/kora_test_path.lua')('kora_lib') .. '?.lua;' .. package.path
+package.path = dofile('.workspace/test/kora_test_path.lua')('kora_lib') .. '?.lua;' .. package.path
 local net = require('mocks').install()
 function GetCurrentResourceName() return 'kora_interior' end
 function GetInvokingResource() return 'legacy-consumer' end

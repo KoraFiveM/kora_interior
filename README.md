@@ -26,7 +26,7 @@ teleports. The model offset must not be guessed from an exit coordinate.
 
 The bundled standard motel is available as `CreateFurniMotelStandard`; the
 optional `CreateFurniMotel` remains a separate model. `CreateGarageMed` uses the
-actual bundled `shell_garagem` archetype. See [asset evidence and placement limits](docs/shell-geometry.md).
+actual bundled `shell_garagem` archetype. See [asset evidence and placement limits](.workspace/docs/shell-geometry.md).
 
 ## Requirements
 
@@ -42,7 +42,7 @@ actual bundled `shell_garagem` archetype. See [asset evidence and placement limi
 
 `shared/config.lua` has one option: `Config.DefaultGeometryPlacement` (`'legacy'` by default, or `'centered'`), used by `createGeometry` when the caller passes no placement.
 
-Full documentation: [docs/](docs/index.md).
+Full documentation: [.workspace/docs/](.workspace/docs/index.md).
 
 ## Compatibility
 
