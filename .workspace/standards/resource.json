@@ -16,9 +16,9 @@
       "fxmanifest.lua"
     ],
     "test": [
-      "tests/geometry.lua",
-      "tests/kora_test_path.lua",
-      "tests/legacy_exports.lua"
+      ".workspace/test/geometry.lua",
+      ".workspace/test/kora_test_path.lua",
+      ".workspace/test/legacy_exports.lua"
     ]
   },
   "exclude": [
@@ -38,7 +38,7 @@
     "txData/*",
     "storage/*",
     "stream/*",
-    "docs/*",
+    ".workspace/docs/*",
     "__pycache__/*",
     "modules/lookup/data/*"
   ],

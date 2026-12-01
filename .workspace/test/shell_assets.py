@@ -12,8 +12,8 @@ import struct
 import sys
 import zlib
 
-ROOT = Path(__file__).resolve().parents[1]
-REPORT = ROOT / 'docs/bundled-shell-bounds.json'
+ROOT = Path(__file__).resolve().parents[2]
+REPORT = ROOT / '.workspace/docs/bundled-shell-bounds.json'
 
 def joaat(name):
     value = 0
