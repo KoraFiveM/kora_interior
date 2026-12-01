@@ -7,7 +7,7 @@
       "client/optional.lua"
     ],
     "server": [
-      "kora_versioncheck.lua"
+      "server/kora_versioncheck.lua"
     ],
     "shared": [
       "config.lua"
