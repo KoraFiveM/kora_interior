@@ -88,7 +88,7 @@ if not ok then print('could not remove geometry:', err) end
 **Representative console output**
 
 ```text
-Ownership is resolved through the same `Kora.resources.registry` used by `createGeometry` (`geometry.owner(entity)`), compared against `GetInvokingResource() or GetCurrentResourceName()`. Entities that exist in the world are deleted with `DeleteEntity`; entities that no longer exist are simply untracked.
+Ownership is resolved through the same `Kora.resources.registry` used by `createGeometry` (`geometry.owner(entity)`), compared against `GetInvokingResource() or GetCurrentResourceName()`. Entities that exist in the world are deleted with `DeleteEntity`; entities that no longer exist are untracked.
 ```
 
 ## Additional details from the code
