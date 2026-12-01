@@ -69,7 +69,7 @@ Kora Interior is a client-only collection of interior "shell" models (houses, ap
 
 ## Full manifest
 
-The excerpt in step 2 is abbreviated. The shipped `fxmanifest.lua` also sets `author`, `description`, `version` and `this_is_a_map 'yes'`, and registers `tests/*.feature` with `qa_feature` for `kora_qa`. The release version is the `version` field of `fxmanifest.lua`.
+The excerpt in step 2 is abbreviated. The shipped `fxmanifest.lua` also sets `author`, `description`, `version` and `this_is_a_map 'yes'`. The release version is the `version` field of `fxmanifest.lua`.
 
 ## Other notes
 

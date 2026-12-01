@@ -15,4 +15,3 @@ Run these from the resource root with `kora_lib` checked out next to it (`../kor
 
 None of these start FiveM.
 
-`.workspace/qa/checklist-core-and-libraries.feature` holds four manual QA scenarios for `kora_qa` (registered with `qa_feature` in `fxmanifest.lua`): shell loads when entered, exit position and heading, shell removed on leaving, and the `createGeometry` / `removeGeometry` exports via `/runcode`.
